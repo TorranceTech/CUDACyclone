@@ -1,0 +1,29 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.out
+build/
+dist/
+
+# CUDA
+*.cubin
+*.fatbin
+*.ptx
+*.cu.o
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
